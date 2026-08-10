@@ -6,13 +6,6 @@
 
 ---
 
-<p align="center">
-  <img src="Images/Cover_Image.png"
-       alt="Customer Churn Prediction Dashboard"
-       width="100%">
-</p>
-
----
 
 ## 📊 Dataset Overview
 
